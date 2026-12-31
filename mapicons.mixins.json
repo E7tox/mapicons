@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "fr.mapicons.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["MapIconMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

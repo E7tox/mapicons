@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="MIT"
+clientSideOnly=true
+
+[[mods]]
+modId="mapicons"
+version="1.0.0"
+displayName="Map Icons"
+displayTest="IGNORE_ALL_VERSION"
+description="Affiche les map art dans les cases d'inventaire."
